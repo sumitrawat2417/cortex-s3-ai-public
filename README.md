@@ -8,7 +8,7 @@
 ![Companion](https://img.shields.io/badge/Companion-CorLink_Web_BLE_5.0-6366f1.svg)
 ![Status](https://img.shields.io/badge/Status-Confidential_%26_Proprietary-red.svg)
 
-**[Launch CorLink Companion App](https://sumitrawat2417.github.io/corlink-public/)**
+**[Watch Hardware Demo Video](https://drive.google.com/file/d/1skNatZr5sLwUapD8Ce8F6Iqmj88R_yZZ/view?usp=sharing)** · **[Launch CorLink Companion App](https://sumitrawat2417.github.io/corlink-public/)**
 
 > **"What if your smartwatch wasn’t just a passive notification screen, but an autonomous edge-AI companion that can see your surroundings, transcribe and summarize your meetings, control your smart home, and act as a wireless PC pointer with a wave of your hand?"**
 
@@ -19,6 +19,27 @@
 <img src="assets/model_img.png" alt="Cortex S3 AI Hardware Prototype Model" width="760" />
 
 *3D hardware prototype layout featuring the Seeed Studio XIAO ESP32-S3 Sense & OV2640 camera, 1.3-inch 240×240 ST7789 IPS display, 4 control inputs, and MPU-6050 6-axis IMU.*
+
+</div>
+
+---
+
+## 📸 Live Demo & Real Hardware Photos
+
+> **Demo Video:** **[Watch Cortex S3 AI in Action (Google Drive)](https://drive.google.com/file/d/1skNatZr5sLwUapD8Ce8F6Iqmj88R_yZZ/view?usp=sharing)**
+
+<div align="center">
+
+| Live Watchface & Camera Module | On-Device 3D Smartwatch Twin & IMU |
+| :---: | :---: |
+| <img src="assets/watchface_closeup.jpeg" alt="Cortex S3 AI Live Watchface Hardware Photo" width="360" /> | <img src="assets/hardware_imu_twin.jpeg" alt="Cortex S3 AI On-Device 3D Smartwatch Twin and IMU Telemetry" width="360" /> |
+| *XIAO ESP32-S3 Sense + OV2640 next to live Pikachu Watchface & Weather UI* | *Real-time 6-axis IMU orientation rendering on the 240×240 IPS display* |
+
+<br />
+
+<img src="assets/hardware_full_build.jpeg" alt="Cortex S3 AI Full Breadboard Hardware Prototype" width="740" />
+
+*Complete bench prototype uniting the ESP32-S3 Sense core, OV2640 camera, ST7789 IPS display, and MPU-6050 IMU.*
 
 </div>
 
