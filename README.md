@@ -14,6 +14,14 @@
 
 **Cortex S3 AI** is a ground-up wearable hardware platform and embedded operating system (**Cortex OS v3.0**) built around a dual-core 240 MHz ESP32-S3 processor with 8 MB Octal PSRAM, an onboard camera, digital PDM microphone, 6-axis IMU, high-speed 240×240 IPS display, and capacitive bezel controls. Designed to work standalone on the wrist or paired seamlessly with the browser-based **CorLink** companion app over Bluetooth Low Energy, it blends fluid 60 FPS embedded graphics with practical edge and multimodal AI tools.
 
+<div align="center">
+
+<img src="assets/model_img.png" alt="Cortex S3 AI Hardware Prototype Model" width="760" />
+
+*3D hardware prototype layout featuring the Seeed Studio XIAO ESP32-S3 Sense & OV2640 camera, 1.3-inch 240×240 ST7789 IPS display, 4 control inputs, and MPU-6050 6-axis IMU.*
+
+</div>
+
 ---
 
 ## 🛠️ Hardware At a Glance
