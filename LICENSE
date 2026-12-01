@@ -1,0 +1,27 @@
+﻿PROPRIETARY AND CONFIDENTIAL NOTICE
+
+Copyright (c) 2026 Sumit Rawat. All Rights Reserved.
+
+NOTICE: Cortex S3 AI — including all source code, firmware architecture internals,
+low-level communication protocols, hardware schematics, PCB layouts, CAD models,
+and associated documentation (collectively, the "Project") — is the confidential
+and proprietary property of Sumit Rawat (Forbit).
+
+THIS PROJECT IS NOT OPEN SOURCE.
+
+This public repository serves strictly as an informational overview and project
+showcase. No source code, schematics, or firmware binaries are published or
+licensed for public use, distribution, modification, or reverse engineering.
+
+1. PROPRIETARY RIGHTS:
+All title, ownership rights, copyright, patents, trademarks, and intellectual
+property rights in and to the Project remain exclusively with Sumit Rawat.
+
+2. RESTRICTIONS:
+Without prior written permission from the copyright holder, you may not:
+(a) Copy, distribute, license, sublicense, sell, rent, lease, transfer, or
+    disclose any part of the Project to any third party;
+(b) Modify, translate, adapt, reverse engineer, decompile, or disassemble
+    any software, firmware, or hardware designs associated with the Project;
+(c) Remove or obscure any copyright, trademark, or proprietary notices;
+(d) Use any portion of the Project for commercial purposes.
