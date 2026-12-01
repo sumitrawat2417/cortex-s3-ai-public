@@ -17,6 +17,12 @@
 
 <div align="center">
 
+<img src="assets/cortex_watch_3d.gif" alt="Cortex S3 AI Animated 3D Watch Model" width="460" />
+
+*Live 3D Watch Digital Twin — **[Drag & Rotate Interactively in CorLink](https://sumitrawat2417.github.io/corlink-public/)***
+
+<br />
+
 | Breadboard Prototype Model | Compact Perfboard Wearable Layout |
 | :---: | :---: |
 | <img src="assets/model_img.png" alt="Cortex S3 AI Breadboard Prototype Model" width="380" /> | <img src="assets/perfboard_model.png" alt="Cortex S3 AI Compact Perfboard Wearable Model" width="380" /> |
