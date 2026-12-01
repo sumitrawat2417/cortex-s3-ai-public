@@ -17,9 +17,10 @@
 
 <div align="center">
 
-<img src="assets/model_img.png" alt="Cortex S3 AI Hardware Prototype Model" width="760" />
-
-*3D hardware prototype layout featuring the Seeed Studio XIAO ESP32-S3 Sense & OV2640 camera, 1.3-inch 240×240 ST7789 IPS display, 4 capacitive bezel inputs, and MPU-6050 6-axis IMU.*
+| Breadboard Prototype Model | Compact Perfboard Wearable Layout |
+| :---: | :---: |
+| <img src="assets/model_img.png" alt="Cortex S3 AI Breadboard Prototype Model" width="380" /> | <img src="assets/perfboard_model.png" alt="Cortex S3 AI Compact Perfboard Wearable Model" width="380" /> |
+| *Full bench breadboard 3D layout (XIAO ESP32-S3 Sense + OV2640, ST7789 IPS, 4 inputs, MPU-6050)* | *Compact perfboard watch layout with corner bezel controls, IPS display, camera & IMU* |
 
 </div>
 
